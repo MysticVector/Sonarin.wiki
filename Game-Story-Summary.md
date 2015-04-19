@@ -1,0 +1,8 @@
+# Game story summary
+
+Sona is a mute teen girl who never knew her parents. The Etwahl, her magical musical instrument was always with her. She was so good with it that she could control people’s hearts. She was also secretly able to use it as a weapon. The one who helped her discover her talents with the Etwahl was her adoptive mother Lestara Buvelle.
+One day in a strange way, the Etwahl moved by itself, out of Sona’s control, and went to kill Lestara with a deadly noise. Sona was really sad and angry but determined that she had to solve this mystery: to learn more about her weapon and know the cause of her mother’s death. That’s why she goes on an adventure on the dangerous lands of Runeterra while fighting different kinds of monsters and evil creatures.
+
+While constantly fighting to survive, she learns a lot about her Etwahl, mastering new abilities each time. She also keeps finding some old artifacts describing the Etwahl and its secrets. On her way she keeps meeting people who give her advice, or tell her cues as to where she can find more information on what she is looking for.
+
+After a long journey and dangerous adventures, she finally finds who is responsible for the evil energy encrusted deep within her Etwahl. She has to take revenge on him, and fights him for a final battle to free herself from the pain she feels. After defeating him, she encounters Lestara’s soul that was imprisoned within the Etwahl, and talked to her for the last time before she could finally ascend into the depths of the sky.
