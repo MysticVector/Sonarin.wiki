@@ -2,7 +2,7 @@
 
 She’s a mute girl in her early 20s.
 
-She has beautiful light blue hair, made up into nice looking ponytails. She wears a light blue dress that goes perfectly with her hair.
+She has beautiful light blue hair, made up into nice looking ponytails. She wears a blue dress that goes perfectly with her hair.
 
 Her magical musical instrument – The Etwahl – is always by her side. She just cannot live without it; it’s the only way she uses to communicate with the outside world. The Etwahl has some strange powers. It can change the hearts and minds of people and even be used as a weapon.
 
