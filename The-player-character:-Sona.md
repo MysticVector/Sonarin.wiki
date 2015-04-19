@@ -15,8 +15,11 @@ Throughout the game, Sona will be fighting enemies in her path, and while fighti
 Sona’s basic moves are as follows: 
 
 **Attack:** Sona sends a bolt of energy that attacks the first enemy it hits.
+
 **Guard:** Sona plays a melody that wraps around her like a bubble and protects her.
+
 **Jump:** Sona send a flow of sound energy that sends her flying off the ground.
+
 **Ultimate attack:** Sona plays a very powerful melody that destroys enemies in front of her, and buffs all her basic moves for some time.
 
 ![Sonarin's basic control scheme](http://i.imgur.com/3vltT8Z.png)
