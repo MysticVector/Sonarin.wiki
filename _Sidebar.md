@@ -1,5 +1,5 @@
-[* Game Story Summary](https://github.com/MysticVector/Sonarin/wiki/Game-Story-Summary)
+[1. Game Story Summary](https://github.com/MysticVector/Sonarin/wiki/Game-Story-Summary)
 
-[* Game Flow](https://github.com/MysticVector/Sonarin/wiki/Game-Flow)
+[2. Game Flow](https://github.com/MysticVector/Sonarin/wiki/Game-Flow)
 
-[* The player character: Sona](https://github.com/MysticVector/Sonarin/wiki/The-player-character:-Sona)
+[3. The player character: Sona](https://github.com/MysticVector/Sonarin/wiki/The-player-character:-Sona)
