@@ -24,7 +24,7 @@ Sona’s basic moves are as follows:
 
 ![Sonarin's basic control scheme](http://i.imgur.com/3vltT8Z.png)
 
-Here is some early prototyping art of Sona:
+Here is some of her early prototyping art:
 
 ![Sona's prototyping art](http://i.imgur.com/wdeSCmR.png)
 
