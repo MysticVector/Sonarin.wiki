@@ -8,4 +8,4 @@ A small 2d Action/Adventure platformer about the story of Sona, one of the champ
 
 **Projected Ship Date:** 01/06/2015
 
-Game Design Wiki By Charaf Errachidi
+**Game Design Wiki By:** Charaf Errachidi ([c.errechidi@mysticvector.com](mailto:c.errechidi@mysticvector.com), [@CErrachidi](https://twitter.com/cerrachidi) [@MysticVector](https://twitter.com/mysticvector))
