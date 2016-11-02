@@ -18,7 +18,8 @@ Sona’s basic moves are as follows:
 
 Here are the control schemes for PC/Console and Mobile:
 
-![Sonarin PC Controls](http://i.imgur.com/iddZpR8.png) ![Sonarin Mobile Controls](http://i.imgur.com/wBuDemf.png)
+![Sonarin PC Controls](http://i.imgur.com/iddZpR8.png)
+![Sonarin Mobile Controls](http://i.imgur.com/wBuDemf.png)
 
 The abilities will have a small cooldown to prevent spamming them in order to hit all the beats.
 
