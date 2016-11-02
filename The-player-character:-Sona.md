@@ -16,7 +16,11 @@ Sona’s basic moves are as follows:
 
 **Ultimate attack:** Sona plays a very powerful melody that destroys enemies in front of her, and buffs all her basic moves for some time.
 
-![Sonarin's basic control scheme](http://i.imgur.com/3vltT8Z.png)
+![Sonarin PC Controls](http://i.imgur.com/iddZpR8.png) ![Sonarin Mobile Controls](http://i.imgur.com/wBuDemf.png)
+
+The abilities will have a small cooldown to prevent spamming them in order to hit all the beats.
+
+There will be two play styles in the game: Either you just try to survive, but you don’t care about your score, or you try to maximize your score and ‘catch’ every single beat. This will be similar to Dust Force’s score in the end where they grade you on the completeness of the level, here reaching the end, and the finess of doing it, which will be for us executing every beat correctly.
 
 Here is some of her early prototyping art:
 
